@@ -1,4 +1,4 @@
-# transformer-architecture-lab
+# TransformerLab: Decoder-Only Transformer 
 
 > A tiny, **readable** GPT you can actually understand — built from scratch in
 > PyTorch, heavily commented, and friendly to laptops (yes, your MacBook too).
@@ -396,6 +396,3 @@ Reimplemented from scratch for learning.
 ## License
 
 [MIT](LICENSE) © 2026 Varad More
-#   t r a n s f o r m e r - a r c h i t e c t u r e - l a b 
- 
- 
