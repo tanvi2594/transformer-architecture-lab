@@ -396,5 +396,6 @@ Reimplemented from scratch for learning.
 ## License
 
 [MIT](LICENSE) © 2026 Varad More
-#   t r a n s f o r m e r - a r c h i t e c t u r e - l a b  
+#   t r a n s f o r m e r - a r c h i t e c t u r e - l a b 
+ 
  

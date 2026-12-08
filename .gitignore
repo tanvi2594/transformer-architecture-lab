@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Datasets & encoded caches (regenerate with data/download.py + train.py)
+data/**/input.txt
+*.bin
+data/**/tokenizer.json
+data/**/meta.txt
+
+# Training outputs / checkpoints (incl. alternates like out_byte/, metrics.csv, plots)
+out/
+out_*/
+*.pt
+
+# OS / editor cruft
+.DS_Store
+.idea/
+.vscode/

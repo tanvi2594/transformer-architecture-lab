@@ -1,0 +1,7 @@
+# Runtime dependencies for nanogpt-from-scratch.
+# Install with: pip install -r requirements.txt
+#
+# PyTorch 2.0+ is required for torch.nn.functional.scaled_dot_product_attention
+# and the torch.amp mixed-precision API used in train.py.
+torch>=2.0
+numpy>=1.21
