@@ -395,4 +395,4 @@ Reimplemented from scratch for learning.
 
 ## License
 
-[MIT](LICENSE) © 2026 Varad More
+[MIT](LICENSE) © 2026 Tanvi Nagar
