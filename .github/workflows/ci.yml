@@ -1,36 +1,39 @@
-name: CI
 
-# Run the test suite on every push to main and on every pull request.
+name: Tests
+
 on:
   push:
-    branches: [main]
   pull_request:
 
 jobs:
-  test:
-    name: tests (py${{ matrix.python-version }})
-    runs-on: ubuntu-latest
+  tests:
+    runs-on: ${{ matrix.os }}
+
     strategy:
       fail-fast: false
       matrix:
-        python-version: ["3.9", "3.11", "3.12"]
+        include:
+          - python-version: "3.9"
+            os: ubuntu-22.04
+          - python-version: "3.11"
+            os: ubuntu-latest
+          - python-version: "3.12"
+            os: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
-      - name: Set up Python ${{ matrix.python-version }}
+      - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
-          cache: pip
 
-      - name: Install dependencies (CPU-only PyTorch)
-        # Pull torch from the CPU wheel index so CI doesn't download the large
-        # CUDA build; numpy + pytest then come from PyPI via the dev requirements.
+      - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
           pip install torch --index-url https://download.pytorch.org/whl/cpu
-          pip install -r requirements-dev.txt
+          pip install -r requirements.txt
 
       - name: Run tests
-        run: pytest -q
+        run: pytest
