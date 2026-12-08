@@ -1,7 +1,6 @@
-# Development / testing dependencies.
-# Install with: pip install -r requirements-dev.txt
+
+# Development and testing dependencies
 -r requirements.txt
-pytest>=7.0
-matplotlib>=3.5   # for plot.py (training curves); not needed to train or sample
 
 pytest>=8.0,<9.0
+matplotlib>=3.5
